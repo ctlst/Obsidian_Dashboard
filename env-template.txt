@@ -1,0 +1,14 @@
+# Parallax Configuration
+# Copy this file to .env and update values as needed
+
+# Parallax server endpoint
+# Default: http://localhost:3001/v1/chat/completions
+PARALLAX_ENDPOINT=http://localhost:3001/v1/chat/completions
+
+# Request timeout in seconds
+# Default: 30
+PARALLAX_TIMEOUT=30
+
+# Enable debug logging
+# Default: false
+DEBUG=false
